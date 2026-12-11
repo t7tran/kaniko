@@ -6,5 +6,5 @@ See https://github.com/osscontainertools/kaniko (maintained fork of the archived
 The latest image can be pulled via:
 
 ```
-docker pull ghcr.io/t7tran/kaniko:1.28.5
+docker pull ghcr.io/t7tran/kaniko:1.29.3
 ```

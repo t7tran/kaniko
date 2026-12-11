@@ -1,10 +1,10 @@
-FROM alpine:3.24.2 as build
+FROM alpine:3.25.0 as build
 
 ENV \
     # https://github.com/stedolan/jq/releases
-    JQ_VERSION=1.7 \
+    JQ_VERSION=1.8.2 \
     # https://github.com/mikefarah/yq/releases
-    YQ_VERSION=4.40.5 \
+    YQ_VERSION=4.54.3 \
     # https://github.com/google/go-containerregistry/releases
     CRANE_VERSION=0.22.1
 
@@ -18,6 +18,6 @@ RUN cp -r /usr/share/zoneinfo /rootfs/usr/share/
 
 
 
-FROM ghcr.io/osscontainertools/kaniko:v1.28.5-debug
+FROM ghcr.io/osscontainertools/kaniko:v1.29.3-debug
 
 COPY --from=build /rootfs /
